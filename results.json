@@ -1,0 +1,18 @@
+{
+  "cv_folds": 5,
+  "n_rows": 1460,
+  "results": [
+    {
+      "model": "Baseline (RF, 7 features)",
+      "cv_mae": 22697,
+      "cv_rmse": 34727,
+      "cv_rmsle": 0.1838
+    },
+    {
+      "model": "Improved (GBM, all features)",
+      "cv_mae": 15523,
+      "cv_rmse": 26479,
+      "cv_rmsle": 0.1266
+    }
+  ]
+}
